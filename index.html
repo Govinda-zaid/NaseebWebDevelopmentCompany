@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Naseeb Web Development Company</title>
+    <link rel="stylesheet" href="style1.Css">
+</head>
+<body>
+    <div class="main">
+        <div class="row1">Naseeb Web Development Company</div>
+        
+        <!-- Top Navigation Bar -->
+        <div class="row2">
+            <div class="row2c1" onclick="showPage('home')">HOME</div>
+            <div class="row2c2" onclick="showPage('about')">ABOUT</div>
+            <div class="row2c3" onclick="showPage('services')">SERVICES</div>
+            <div class="row2c4" onclick="showPage('work')">WORK</div>
+            <div class="row2c5" onclick="showPage('contact')">CONTACT US</div>
+        </div>
+
+        <!-- Middle Section -->
+        <div class="row3">
+            <!-- Left Side Menu -->
+            <div class="row3c1">
+                <div onclick="showPage('home')">HOME</div>
+                <div onclick="showPage('about')">ABOUT</div>
+                <div onclick="showPage('services')">SERVICES</div>
+                <div onclick="showPage('work')">WORK</div>
+                <div onclick="showPage('contact')">CONTACT US</div>
+            </div>
+
+            <!-- Right Side Detail Box -->
+            <div class="row3c2" id="detail-box">
+                <img src="Images/5.jpg" alt="Home Banner">
+            </div>
+        </div>
+
+        <!-- Clients Heading -->
+         <!-- Services Heading -->
+<div class="row4">
+    OUR SERVICES
+</div>
+
+<!-- 3 Service Cards -->
+<div class="row5">
+    <div class="row5c1 service-card card1">
+        <div class="icon">&lt;/&gt;</div>
+        <h3>Web Development</h3>
+    </div>
+    <div class="row5c2 service-card card2">
+        <div class="icon">&#9881;</div>
+        <h3>Web Application Development</h3>
+    </div>
+    <div class="row5c3 service-card card3">
+        <div class="icon">&#128295;</div>
+        <h3>Web Maintenance</h3>
+    </div>
+</div>
+
+
+        <!-- Footer Links -->
+        <div class="row6">
+            <span onclick="showPage('home')">HOME</span> | 
+            <span onclick="showPage('about')">ABOUT</span> | 
+            <span onclick="showPage('services')">SERVICES</span> | 
+            <span onclick="showPage('work')">WORK</span> | 
+            <span onclick="showPage('contact')">CONTACT US</span>
+        </div>
+    </div>
+
+    <!-- Click Par Detail Badalne Wala Code -->
+    <script>
+        function showPage(page) {
+            var box = document.getElementById("detail-box");
+
+            if (page === "home") {
+                box.innerHTML = '<div class="page-content"><h2>Welcome to Home</h2><p>Yeh hamari official website hai. Yahan aapko web development, office solutions aur digital services ki mukammal maloomat milegi.</p></div>';
+            } 
+            else if (page === "about") {
+                box.innerHTML = '<div class="page-content"><h2>About Us</h2><p>Hum ek IT aur Web Development company hain. Hamari team websites aur software solutions banati hai.</p></div>';
+            } 
+            else if (page === "services") {
+                box.innerHTML = '<div class="page-content"><h2>Our Services</h2><ul><li>Website Development</li><li>Web Application Development</li></ul></div>';
+            } 
+            else if (page === "work") {
+                box.innerHTML = '<div class="page-content"><h2>Our Work & Portfolio</h2><p>Hum ny naya kaam shuru kia hai, filhal to koi development nahi ki kisi company k lyn lykin koi kaam milega tow acha hi hoga.</p></div>';
+            } 
+            else if (page === "contact") {
+                box.innerHTML = '<div class="page-content"><h2>Contact Us</h2><p><b>Phone:</b> +92 3138434775<br> <b>Address:</b> Main Shahrah-e-Faisal, Karachi, Pakistan.</p></div>';
+            }
+        }
+    </script>
+</body>
+</html>
